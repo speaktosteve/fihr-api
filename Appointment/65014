@@ -1,0 +1,57 @@
+{
+  "resourceType": "Bundle",
+  "type": "searchset",
+  "total": 1,
+  "entry": [
+    {
+      "search": { "mode": "match" },
+      "resource": {
+        "resourceType": "Appointment",
+        "id": "65014",
+        "status": "booked",
+        "description": "Cardiology",
+        "start": "2027-06-15T09:30:00Z",
+        "end": "2027-06-15T10:00:00Z",
+        "patientInstruction": "Please arrive 15 minutes before your appointment.",
+        "participant": [
+          {
+            "actor": {
+              "reference": "Patient/test-patient",
+              "display": "Test Patient"
+            },
+            "status": "accepted"
+          },
+          {
+            "actor": {
+              "reference": "Practitioner/test-clinician",
+              "display": "Dr Test Clinician"
+            },
+            "status": "accepted"
+          },
+          {
+            "actor": {
+              "reference": "Location/test-clinic",
+              "display": "Test Clinic"
+            },
+            "status": "accepted"
+          }
+        ]
+      }
+    },
+    {
+      "search": { "mode": "include" },
+      "resource": {
+        "resourceType": "Location",
+        "id": "test-clinic",
+        "name": "Test Clinic",
+        "status": "active",
+        "address": {
+          "line": ["Test Hospital", "1 Example Street"],
+          "city": "London",
+          "postalCode": "SE1 1AA",
+          "country": "GB"
+        }
+      }
+    }
+  ]
+}
